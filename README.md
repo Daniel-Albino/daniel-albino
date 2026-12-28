@@ -23,6 +23,7 @@ Computer Engineering at ISEC, in Coimbra, Portugal.
 
 ## Contact
 
+<a href="https://www.linkedin.com/in/daniel-dias-albino/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge"></a>
 <a href="mailto:danielalbino@live.com.pt"><img alt="Email" src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge"></a>
 
 <picture>
