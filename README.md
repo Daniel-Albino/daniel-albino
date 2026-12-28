@@ -1,6 +1,6 @@
 ### Hi, I'm Daniel! 👋
 
-I build web applications with Ruby on Rails, PostgreSQL and Docker.
+Full Stack Engineer at LoopOS, working with Ruby on Rails, PostgreSQL and Sidekiq.
 Computer Engineering at ISEC, in Coimbra, Portugal.
 
 ## Featured projects
